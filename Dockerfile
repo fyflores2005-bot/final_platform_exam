@@ -30,6 +30,8 @@ RUN php bin/console importmap:install --no-interaction
 
 RUN php bin/console cache:warmup --env=prod --no-debug || true
 
+
+# runtime stage
 FROM php:8.3-fpm as runtime
 
 WORKDIR /app
